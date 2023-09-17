@@ -5,15 +5,12 @@
 <li>로그인 시 DB에 저장된 ID와 PW를 가져와<br>
 사용자가 입력한 값과 비교해서 값이 일치할 때 로그인 허용</li>
 <li>로그인 성공 시 Session 생성 및 메인 페이지로 이동</li>
-<li>로그아웃시 메인페이지로 이동</li>
+<li>로그 아웃시 메인페이지로 이동</li>
 </ul>
 <h3><a id="user-content--code" class="anchor" aria-hidden="true" tabindex="-1" href="#-code"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a>💻 code</h3>
 <details>
 <summary> MemberController.java </summary>
-<div class="highlight highlight-source-java notranslate position-relative overflow-auto"><pre><span class="pl-c">//로그인 - 회원 가입 컨트롤러</span>
-<span class="pl-c1">@</span><span class="pl-c1">RestController</span>(<span class="pl-s">"memberController"</span>)
-<span class="pl-c1">@</span><span class="pl-c1">RequestMapping</span>(<span class="pl-s">"/movie"</span>)
-<span class="pl-k">public</span> <span class="pl-k">class</span> <span class="pl-smi">MemberController</span> {
+ {
 		
 	
 	<span class="pl-c">//얘를 호출하면 MemberServiceImpl이 딸려 들어옴</span>
